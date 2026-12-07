@@ -1,0 +1,13 @@
+{
+  "public_key": "d55f9d541774880050eef499aa33008156ea20427a47de9739a35be880ce33bf",
+  "signature": "077b0cf654caa2fea06ac3ec15d4af75597a790704e34c8e5858abfbe1cafe4d0879c808afcb0dd2d33f066f649578b077eeb0374507f522ccc023ad7db54d00",
+  "sth": {
+    "clinic_id": "018b7266-7840-76c6-b6ad-fa7be7efed79",
+    "key_id": "5814459cfdd6f18f",
+    "prev_root_hex": "34aef7c0dc2c4a69abde3d3d553e6368c0cc04873aeb29181a12050e7f6b337d",
+    "root_hex": "fe8aa4b01f53b979ce9c067127b138600e41c26c6f363024b8ae661b45d6773f",
+    "timestamp": 1796618000000,
+    "tree_size": 107872
+  },
+  "sth_digest": "f3b666e4a38e7eccb386e59a91b4f9266a67a1e595eb1e3a43f2d26f2380eee8"
+}
